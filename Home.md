@@ -6,3 +6,6 @@
 
 [こちらのリンクから遊べます]
 (https://cansuuke.github.io/assessment/assessment.html)
+## 診断結果
+
+[こちら](Results)
